@@ -79,10 +79,10 @@ The first prompt produces a shot table and per-shot prompts. The second extracts
 ## Demo
 
 <p align="center">
-  <a href="assets/demo.mp4"><img src="assets/demo.gif" alt="Aeolus Reel · Motion Direction Studio 15-second autoplay demo" width="100%"></a>
+  <a href="assets/demo.mp4"><img src="assets/demo.webp" alt="Aeolus Reel · Motion Direction Studio 15-second autoplay demo" width="100%"></a>
 </p>
 
-<sub>The GIF loops automatically. Click it to open the MP4 with audio (1280×720).</sub>
+<sub>The WebP loops automatically. Click it to open the MP4 with audio (1280×720).</sub>
 
 ## How auto-trigger works
 
@@ -129,7 +129,7 @@ aeolus-reel/
 │   ├── banner.jpg                # 1600×500 series banner
 │   ├── demo.png                  # 1792×1024 key visual
 │   ├── demo.mp4                  # 15-second, 720p demo (with audio)
-│   └── demo.gif                  # 15-second autoplay GIF (8 fps)
+│   └── demo.webp                 # 15-second autoplay WebP (20 fps)
 ├── references/
 │   ├── storyboard.md             # Shot-table template, first 3 seconds, pacing, lint
 │   ├── directing.md              # Camera grammar, style locks, AI-tell review
