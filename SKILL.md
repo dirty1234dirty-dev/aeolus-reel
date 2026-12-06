@@ -3,7 +3,7 @@ name: aeolus-reel
 description: "把故事、口播稿或一句需求轉成可執行的動畫製作包：任務分類、風格鎖、鏡頭表、逐鏡影片生成提示詞、成片節奏診斷與交付 QA。Use when the user asks for animation direction, storyboard or shot tables, camera-movement replication, short-video generation prompts, motion graphics pacing, or a diagnosis of why an edit feels like slides. 觸發詞：動畫、動效、運鏡、鏡頭表、分鏡、短片、成片、復刻動畫、解說動畫、影片生成提示詞、影片提示詞、storyboard、motion graphics、video prompt、節奏、導演。"
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   language: "zh-TW"
   tags: [animation, storyboard, video-prompts, motion-design, directing]
 ---
