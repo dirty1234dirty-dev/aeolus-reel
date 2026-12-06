@@ -194,3 +194,14 @@ Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=rep
 ## English summary
 
 Aeolus Reel is a standalone Agent Skill that turns a story, voiceover script, or product brief into an executable animation package: a six-column shot table, a locked visual style, per-shot video-generation prompts, and a delivery QA note. It classifies the task first, then freezes look, palette, and character rules before any generation happens. Each generated clip is capped at roughly eight seconds and must pass still-frame checks against the style lock. The skill also diagnoses common failures such as slide-deck pacing, abstract scenes without objects, dead backgrounds, and per-shot style drift. It depends on no external API and works offline by degrading to plans, prompts, and checklists.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：動畫 Agent Skill · 分鏡 · 鏡頭表 · AI 影片提示詞（點開展開）</summary>
+
+**繁中**：動畫技能、動畫 Agent Skill、分鏡、鏡頭表、運鏡復刻、AI 影片提示詞、影片生成提示詞、動效節奏、解說動畫、短片成片、成片 QA、剪輯節奏診斷、motion graphics 導演
+
+**English**: animation agent skill · storyboard skill · shot table · camera movement replication · AI video generation prompts · motion graphics pacing · explainer animation · short video · edit pacing QA
+
+</details>

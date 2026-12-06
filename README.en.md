@@ -206,3 +206,14 @@ MIT. See [LICENSE](LICENSE). You may use, modify, and redistribute this skill; k
 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=aeolus-reel) builds agent skills, LLM tooling, and cross-platform software. Visit [olithm.com](https://olithm.com/) for products, services, and support.
 
 If this skill saves you time, star the repository or share it with someone who needs it.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：動畫 Agent Skill · 分鏡 · 鏡頭表 · AI 影片提示詞（點開展開）</summary>
+
+**繁中**：動畫技能、動畫 Agent Skill、分鏡、鏡頭表、運鏡復刻、AI 影片提示詞、影片生成提示詞、動效節奏、解說動畫、短片成片、成片 QA、剪輯節奏診斷、motion graphics 導演
+
+**English**: animation agent skill · storyboard skill · shot table · camera movement replication · AI video generation prompts · motion graphics pacing · explainer animation · short video · edit pacing QA
+
+</details>
