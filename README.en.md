@@ -82,7 +82,7 @@ The first prompt produces a shot table and per-shot prompts. The second extracts
   <a href="assets/demo.mp4"><img src="assets/demo.webp" alt="Aeolus Reel · Motion Direction Studio 15-second autoplay demo" width="100%"></a>
 </p>
 
-<sub>The WebP loops automatically. Click it to open the MP4 with audio (1280×720).</sub>
+<sub>The 960×540, 20 fps WebP loops automatically. Click it to open the MP4 with audio (1280×720).</sub>
 
 ## How auto-trigger works
 

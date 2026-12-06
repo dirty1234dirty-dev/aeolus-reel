@@ -73,7 +73,7 @@ cp -R aeolus-reel .opencode/skills/aeolus-reel
   <a href="assets/demo.mp4"><img src="assets/demo.webp" alt="Aeolus Reel 15 秒自動播放演示" width="100%"></a>
 </p>
 
-WebP 會自動循環播放；[點擊開啟有聲 MP4](assets/demo.mp4)（1280×720，附原創環境音）。
+960×540、20 fps 的 WebP 會自動循環播放；[點擊開啟有聲 MP4](assets/demo.mp4)（1280×720，附原創環境音）。
 
 畫面為以生成式工具製作的原創示意，用來說明工作流與交付型態；影片由主視覺的慢速運鏡、功能字幕與進度條構成，不是實際軟體介面，也不含第三方商標圖像或素材。
 
